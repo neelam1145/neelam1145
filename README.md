@@ -4,7 +4,7 @@
 +------------------------------------------------------------------+
 | N E E L A M                                                      |
 | Developer | Web Development                                      |
-| Learning and building with modern web technologies.               |
+| Learning and building with modern web technologies.              |
 +------------------------------------------------------------------+
 ```
 
